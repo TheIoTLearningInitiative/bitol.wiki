@@ -22,3 +22,15 @@ $ docker build -t user/core-dronekit -f Dockerfile.dronekit .
 ```sh
 $ docker build -t user/task-id -f Dockerfile.id .
 ```
+
+# Run
+
+```sh
+user@xunankab:~/bitol/VirtualDroneSolution/UseCases/XunanKab$ bash Vehicle.sh -i powerup -s 172.17.0.1 -n quintanaroo -m 2 -g 15552
+```
+
+```sh
+user@xunankab:~/bitol/VirtualDroneSolution/UseCases/XunanKab$ docker run user/task-id tcp:138.197.220.104:6762 1
+```
+
+- QGroundControl: 138.197.220.104:6762
