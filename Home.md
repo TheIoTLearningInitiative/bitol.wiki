@@ -38,3 +38,4 @@ user@xunankab:~/bitol/VirtualDroneSolution/UseCases/XunanKab$ docker run user/ta
 ToDo
 
 - Fix the allocation of ports in Vehicle
+- https://app.gitbook.com/@theiotlearninginitiative/s/bitol/virtual-drone-solution/uses-cases/tasks
